@@ -13,3 +13,5 @@
     * [Motivations for Neural Networks](https://github.com/ignacio-alorre/Machine-Learning/wiki/Motivations-for-Neural-Networks)
     * [Neural Networks](https://github.com/ignacio-alorre/Machine-Learning/wiki/Neural-Networks)
     * [Neural Networks Examples](https://github.com/ignacio-alorre/Machine-Learning/wiki/Neural-Networks-Examples)
+    * [NN Cost Function and Backpropagation](https://github.com/ignacio-alorre/Machine-Learning/wiki/NN-Cost-Function-and-Backpropagation)
+    * [NN Backpropagation in Practice](https://github.com/ignacio-alorre/Machine-Learning/wiki/NN-Backpropagation-in-Practice)
