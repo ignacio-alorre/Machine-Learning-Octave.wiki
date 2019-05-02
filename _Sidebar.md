@@ -2,3 +2,7 @@
     * [Introduction](https://github.com/ignacio-alorre/Machine-Learning/wiki/Linear-Regression-Introduction)
     * [Multivariate Linear Regression](https://github.com/ignacio-alorre/Machine-Learning/wiki/Multivariate-Linear-Regression)
     * [Normal Equation](https://github.com/ignacio-alorre/Machine-Learning/wiki/Normal-Equation)
+
+* Logistic Regression
+    * [Classifciation and Representation](https://github.com/ignacio-alorre/Machine-Learning/wiki/Classifciation-and-Representation)
+    * [Logistic-Regression-Model](https://github.com/ignacio-alorre/Machine-Learning/wiki/Logistic-Regression-Model)
