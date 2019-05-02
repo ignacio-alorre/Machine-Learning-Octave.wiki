@@ -8,3 +8,8 @@
     * [Logistic Regression Model](https://github.com/ignacio-alorre/Machine-Learning/wiki/Logistic-Regression-Model)
     * [Multiclass Classification](https://github.com/ignacio-alorre/Machine-Learning/wiki/Multiclass-Classification)
     * [Overfitting Problem](https://github.com/ignacio-alorre/Machine-Learning/wiki/The-problem-of-the-Overfitting)
+
+* Neural Networks
+    * [Motivations for Neural Networks](https://github.com/ignacio-alorre/Machine-Learning/wiki/Motivations-for-Neural-Networks)
+    * [Neural Networks](https://github.com/ignacio-alorre/Machine-Learning/wiki/Neural-Networks)
+    * [Neural Networks Examples](https://github.com/ignacio-alorre/Machine-Learning/wiki/Neural-Networks-Examples)
