@@ -89,7 +89,7 @@ The goal is to find the parameters which can trace a function as close as possib
 
 A more accurate definition for a cost function:
 
-![Cost 4](/_Images/LinearRegression/costML4.png)
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/LinearRegression/costML4.png" alt="costML4" width="400"/>
 
 To recap:
 
