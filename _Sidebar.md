@@ -5,4 +5,6 @@
 
 * Logistic Regression
     * [Classifciation and Representation](https://github.com/ignacio-alorre/Machine-Learning/wiki/Classifciation-and-Representation)
-    * [Logistic-Regression-Model](https://github.com/ignacio-alorre/Machine-Learning/wiki/Logistic-Regression-Model)
+    * [Logistic Regression Model](https://github.com/ignacio-alorre/Machine-Learning/wiki/Logistic-Regression-Model)
+    * [Multiclass Classification](https://github.com/ignacio-alorre/Machine-Learning/wiki/Multiclass-Classification)
+    * [Overfitting Problem](https://github.com/ignacio-alorre/Machine-Learning/wiki/The-problem-of-the-Overfitting)
