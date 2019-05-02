@@ -43,6 +43,8 @@ We could turn this example into a classification problem by instead making our o
 
 <img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/ClassificationRepresentation/cr1.png" alt="gradML11" width="400"/>
 
+<img src="./_Images/ClassificationRepresentation/cr1.png" alt="gradML11" width="400"/>
+
 ![IntroML1](/_Images/LinearRegression/introML1.png)
 ![IntroML1](/master/_Images/LinearRegression/introML1.png)
 ![IntroML1](/blob/master/_Images/LinearRegression/introML1.png)
