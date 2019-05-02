@@ -35,7 +35,7 @@ We could turn this example into a classification problem by instead making our o
 **Regression Example**: From the given values (red crosses) you define a function which goes through the most of them. There are several options as you can see (blue and purple line)
 
 ![Sth](https://github.com/ignacio-alorre/Machine-Learning/blob/master/_Images/ClassificationRepresentation/cr1.png)
-![Sth](https://github.com/ignacio-alorre/Machine-Learning/blob/master/_Images/ClassificationRepresentation/cr1.png)
+![Sth](/ignacio-alorre/Machine-Learning/blob/master/_Images/ClassificationRepresentation/cr1.png)
 ![IntroML1](/_Images/LinearRegression/introML1.png)
 ![IntroML1](/master/_Images/LinearRegression/introML1.png)
 ![IntroML1](/blob/master/_Images/LinearRegression/introML1.png)
