@@ -6,7 +6,7 @@ Let's see an approach to Support Vector Machine based on Logistic Regression
 
 Now comparing Logistic regression with support vector machines, we can see we don't need any longer the m variables dividing to produce the average, and instead of using λ, we have a new variable multiplying the main term, instead of the regularisation. We consider that C = 1/λ
 
-<img src="/_Images/SupportVectorMachine/vm2.png" alt="VM1" width="450"/>
+<img src="/_Images/SupportVectorMachine/vm2.png" alt="VM2" width="450"/>
 
 Large Margin Intuition
 
