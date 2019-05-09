@@ -39,7 +39,7 @@ What we will see is only points next to landmarks 1 and 2 will have a value of 1
 
 <img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/SupportVectorMachine/kn10.png" alt="KN10" width="450"/>
 
-From where do we get the landmarks?
+### From where do we get the landmarks?
 
 Give a dataset with several positive examples, we will place a landmark in every positive sample. 
 
