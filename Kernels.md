@@ -48,10 +48,9 @@ Each feature will be the similarity between the training sample and that landmar
 
 <img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/SupportVectorMachine/kn11.png" alt="KN11" width="450"/>
 
-How to use Support Vector Machine
+### How to use Support Vector Machine
 
 <img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/SupportVectorMachine/kn12.png" alt="KN12" width="450"/>
-
 
 Now it is time to get the parameters Ө. Notice the parameter of the cost function now it’s the product between ӨT*f. We should also take into account that the number of features we will have is equal to the number of samples (m = n). Also notice Ө2 = ӨT*Ө
 
