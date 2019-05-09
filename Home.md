@@ -1,1 +1,20 @@
-Welcome to the Machine-Learning wiki!
+Wiki index for Machine Learning
+
+* Linear Regression
+    * [Introduction](https://github.com/ignacio-alorre/Machine-Learning/wiki/Linear-Regression-Introduction)
+    * [Multivariate Linear Regression](https://github.com/ignacio-alorre/Machine-Learning/wiki/Multivariate-Linear-Regression)
+    * [Normal Equation](https://github.com/ignacio-alorre/Machine-Learning/wiki/Normal-Equation)
+
+* Logistic Regression
+    * [Classifciation and Representation](https://github.com/ignacio-alorre/Machine-Learning/wiki/Classifciation-and-Representation)
+    * [Logistic Regression Model](https://github.com/ignacio-alorre/Machine-Learning/wiki/Logistic-Regression-Model)
+    * [Multiclass Classification](https://github.com/ignacio-alorre/Machine-Learning/wiki/Multiclass-Classification)
+    * [Overfitting Problem](https://github.com/ignacio-alorre/Machine-Learning/wiki/The-problem-of-the-Overfitting)
+
+* Neural Networks
+    * [Motivations for Neural Networks](https://github.com/ignacio-alorre/Machine-Learning/wiki/Motivations-for-Neural-Networks)
+    * [Neural Networks](https://github.com/ignacio-alorre/Machine-Learning/wiki/Neural-Networks)
+    * [Neural Networks Examples](https://github.com/ignacio-alorre/Machine-Learning/wiki/Neural-Networks-Examples)
+    * [NN Cost Function and Backpropagation](https://github.com/ignacio-alorre/Machine-Learning/wiki/NN-Cost-Function-and-Backpropagation)
+    * [NN Backpropagation in Practice](https://github.com/ignacio-alorre/Machine-Learning/wiki/NN-Backpropagation-in-Practice)
+
