@@ -44,17 +44,20 @@ Give a dataset with several positive examples, we will place a landmark in every
 
 <img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/SupportVectorMachine/kn10.png" alt="KN10" width="450"/>
 
-Each feature will be the similarity between the training sample and that landmark. Then for each training example we will need to calculate:
+
 
 <img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/SupportVectorMachine/kn11.png" alt="KN11" width="450"/>
 
-### How to use Support Vector Machine
+Each feature will be the similarity between the training sample and that landmark. Then for each training example we will need to calculate:
 
 <img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/SupportVectorMachine/kn12.png" alt="KN12" width="450"/>
 
-Now it is time to get the parameters Ө. Notice the parameter of the cost function now it’s the product between ӨT*f. We should also take into account that the number of features we will have is equal to the number of samples (m = n). Also notice Ө2 = ӨT*Ө
+### How to use Support Vector Machine
 
 <img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/SupportVectorMachine/kn13.png" alt="KN13" width="450"/>
+
+Now it is time to get the parameters Ө. Notice the parameter of the cost function now it’s the product between ӨT*f. We should also take into account that the number of features we will have is equal to the number of samples (m = n). Also notice Ө2 = ӨT*Ө
+
 <img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/SupportVectorMachine/kn14.png" alt="KN14" width="450"/>
 <img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/SupportVectorMachine/kn15.png" alt="KN15" width="450"/>
 
