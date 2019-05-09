@@ -8,9 +8,11 @@ Now comparing Logistic regression with support vector machines, we can see we do
 
 <img src="/_Images/SupportVectorMachine/vm2.png" alt="VM1" width="450"/>
 
+Large Margin Intuition
+
 <img src="/_Images/SupportVectorMachine/vm3.png" alt="VM3" width="450"/>
 
-Large Margin Intuition
+
 
 <img src="/_Images/SupportVectorMachine/vm4.png" alt="VM4" width="450"/>
 
