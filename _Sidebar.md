@@ -15,3 +15,10 @@
     * [Neural Networks Examples](https://github.com/ignacio-alorre/Machine-Learning/wiki/Neural-Networks-Examples)
     * [NN Cost Function and Backpropagation](https://github.com/ignacio-alorre/Machine-Learning/wiki/NN-Cost-Function-and-Backpropagation)
     * [NN Backpropagation in Practice](https://github.com/ignacio-alorre/Machine-Learning/wiki/NN-Backpropagation-in-Practice)
+
+* Support Vector Machine
+    * [Large Margin Intuition](https://github.com/ignacio-alorre/Machine-Learning/wiki/Large-Margin-Intuition)
+    * [Kernels](https://github.com/ignacio-alorre/Machine-Learning/wiki/Kernels)
+    * [SVM in Practice](https://github.com/ignacio-alorre/Machine-Learning/wiki/SVM-in-Practice)
+
+
