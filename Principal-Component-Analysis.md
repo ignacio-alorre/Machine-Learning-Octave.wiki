@@ -37,8 +37,9 @@ The output of the function svd are three matrices: U, S and V.
 
 Now to get the vector z, the other element we need to compute.
 
-img
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/Clustering/pc8.png" alt="PC8" width="450"/>
 
 ### 
 Principal Component Analysis (PCA) algorithm summary
 
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/Clustering/pc9.png" alt="PC9" width="450"/>
