@@ -31,7 +31,7 @@ Svd: Singular Value Decomposition. This function is equivalent to eig(), but mor
 
 The output of the function svd are three matrices: U, S and V.
 
-	-U Matrix, will be a nxn matrix which will content the u1, u2… vectors. In case we want to reduce the data from n-dimensions to k-dimensions, we need to pick just the k first vectors (columns) of the U matrix.
+**Note:** U Matrix, will be a nxn matrix which will content the u1, u2… vectors. In case we want to reduce the data from n-dimensions to k-dimensions, we need to pick just the k first vectors (columns) of the U matrix.
 
 <img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/Clustering/pc7.png" alt="PC7" width="600"/>
 
