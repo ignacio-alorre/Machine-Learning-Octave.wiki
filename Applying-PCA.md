@@ -10,6 +10,6 @@ Average squared projection error. It tries to minimize the squared distance betw
 
 Total variation in the data. Average length (variation) squared of the training examples Xi. Basically it estimates how far are my training examples from the vector u, that is from being all zeros:
 
-<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/Clustering/pa3.png" alt="PA3" width="350"/>
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/Clustering/pa3.png" alt="PA3" width="350"/> <br>
 
-<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/Clustering/pa4.png" alt="PA4" width="350"/>
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/Clustering/pa4.png" alt="PA4" width="550"/>
