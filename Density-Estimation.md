@@ -59,13 +59,15 @@ To calculate p(x)
 
 <img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad15.png" alt="AD15" width="450"/>
 
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad16.png" alt="AD16" width="450"/>
+
 Now we place two test examples:
 
-<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad16.png" alt="AD16" width="450"/>
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad17.png" alt="AD17" width="450"/>
 
 ### Building an Anomaly Detection System
 
-<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad17.png" alt="AD17" width="450"/>
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad18.png" alt="AD18" width="450"/>
 
 ### Aircraft engines motivating example
 
@@ -76,15 +78,15 @@ The tipical way to split this training set would be as follows:
 
 ### Algorithm evaluation
 
-<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad17.png" alt="AD17" width="450"/>
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad19.png" alt="AD19" width="450"/>
 
 ### Anomaly Detection vs Supervised Learning
 
-<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad18.png" alt="AD18" width="450"/>
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad20.png" alt="AD20" width="450"/>
 
 ### Some examples for each type
 
-<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad19.png" alt="AD19" width="450"/>
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad21.png" alt="AD21" width="450"/>
 
 ### Choosing what features to Use
 
@@ -92,24 +94,24 @@ Non-gaussian distributions
 
 Sometimes we have distributions which doesn't look like Gaussians at all, and it is necessary to apply a transformation on them before. For example:
 
-<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad20.png" alt="AD20" width="450"/>
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad22.png" alt="AD22" width="450"/>
 
 Other times, it is necessary to apply x1/n or log(x+c)… In the previous examples, n and c are parameters which will make our distribution more gaussian. You can play with this transformation until you come across one that suits you.
 
 ### Error Analysis for anomaly detection
 
-<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad21.png" alt="AD21" width="450"/>
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad23.png" alt="AD23" width="450"/>
 
 Now let's imagine we have in the middle of my normal examples an anomalous examples. Like in the image below. So what will be necessary, will be to add use a second feature, for example x2, to plot again our examples, and there we can see the anomalous examples is outside of the normal examples.
 
-<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad22.png" alt="AD22" width="450"/>
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad24.png" alt="AD24" width="450"/>
 
 ### Example of how to choose features:
 
-<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad23.png" alt="AD23" width="450"/>
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad25.png" alt="AD25" width="450"/>
 
 Now depending on the type of problem you are facing, you may create new features combining the previous given 4. Something like:
 
-<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad24.png" alt="AD24" width="450"/>
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/AnomaliDetection/ad26.png" alt="AD26" width="450"/>
 
 Suppose your anomaly detection algorithm is performing poorly and outputs a large value of p(x) for many normal examples and for many anomalous examples in yoyr cross valiation dataset. A change in the algorithm which is most likely to help is to come up with more features to distinguish between the normal and the anomalous example.
