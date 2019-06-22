@@ -1,3 +1,5 @@
+Wiki index for Machine Learning
+
 * Linear Regression
     * [Introduction](https://github.com/ignacio-alorre/Machine-Learning/wiki/Linear-Regression-Introduction)
     * [Multivariate Linear Regression](https://github.com/ignacio-alorre/Machine-Learning/wiki/Multivariate-Linear-Regression)
@@ -16,9 +18,19 @@
     * [NN Cost Function and Backpropagation](https://github.com/ignacio-alorre/Machine-Learning/wiki/NN-Cost-Function-and-Backpropagation)
     * [NN Backpropagation in Practice](https://github.com/ignacio-alorre/Machine-Learning/wiki/NN-Backpropagation-in-Practice)
 
-* Support Vector Machine
-    * [Large Margin Intuition](https://github.com/ignacio-alorre/Machine-Learning/wiki/Large-Margin-Intuition)
-    * [Kernels](https://github.com/ignacio-alorre/Machine-Learning/wiki/Kernels)
-    * [SVM in Practice](https://github.com/ignacio-alorre/Machine-Learning/wiki/SVM-in-Practice)
+* Clustering
+    * [Clustering](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Clustering)
+    * [Dimensional Reduction Motivation](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Dimensional-Reduction-Motivation)
+    * [Principal Component Analysis](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Principal-Component-Analysis)
+    * [Applying PCA](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Applying-PCA)
 
+* Anomaly Detection
+    * [Density Estimation](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Density-Estimation)
+    * [Multivariate Gaussian Distribution](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Multivariate-Gaussian-Distribution)
+    * [Predicting Movie Rating](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Predicting-Movie-Rating)
+    * [Collaborative Filtering](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Collaborative-Filtering)
 
+* Large Scale Machine Learning
+    * [Gradient Descent With Large Datasets](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Gradient-Descent-with-Large-Datasets)
+    * [Online Learning](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Online-Learning)
+    * [Map Reduce and Data Parallelism](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Map-Reduce-and-Data-Parallelism)
