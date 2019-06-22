@@ -12,13 +12,11 @@ Plot a learning curve for a range of values of m and verify that the algorithm h
 
 The plot on the left presents high variance. The Plot on the right presents high variance. If the plot on the left is the result fot 1000 examples, we can see that by increasing  our amount of samples we will not get better results, so it doesn't really make sense. However if we have a plot as on the left side we may consider that by increasing the number of samples we will be able to get better results.
 
-img
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/LargeScaleML/gdl3.png" alt="GDL3" width="450"/>
 
 ### Linear Regression with gradient descent
 
-img
-
-img
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/LargeScaleML/gdl4.png" alt="GDL4" width="450"/>
 
 The problem is in case m is a large value, it is very expensive to computate batch gradient descent.
 
@@ -26,7 +24,7 @@ The problem is in case m is a large value, it is very expensive to computate bat
 
 Now we are going to use as an alternative Stochastic Gradient Descent. With this approach what we will do is to randomly shuffle the dataset and then apply the gradient descent to just one single example of the dataset at a time. With this we will speed up the process a lot.
 
-img
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/LargeScaleML/gdl5.png" alt="GDL5" width="450"/>
 
 The problem of this algorithm is that it doesn't converge directly to the global minimum, but instead goes step by step approaching to the minimum (not always in the optimal direction) and at the end, end up wondering around the global minimum.
 
@@ -34,11 +32,11 @@ And the repeat loop, normally you need to take from 1 to 10 passes, depending on
 
 Mini-batch gradient descent
 
-img
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/LargeScaleML/gdl6.png" alt="GDL6" width="450"/>
 
 Where b is the mini-batch size. It usually is a value between 2 and 100.
 
-img
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/LargeScaleML/gdl7.png" alt="GDL7" width="450"/>
 
 So in this case after looking at the first 10 examples we can start making progress in our cost function. We don't need to go thorugh the all 1000.
 
@@ -48,7 +46,7 @@ Mini-batch gradient descent will out-perform SGD if used with vectorization.
 
 Checking for convergence
 
-img
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/LargeScaleML/gdl8.png" alt="GDL8" width="450"/>
 
 How do you make sure that it's converging okay? How do you tune the learning rate alpha with Stochastic Gradient Descent? In Batch Gradient Descent, our standard way for making sure that BGD was converging was by plotting the optimization cost function as a function of the number of iterations. So we would make sure that this cost function is decreasing on every iteration. 
 
@@ -58,17 +56,17 @@ A SGD is scanning through our training set right before we have updated theta us
 
 These are some examples. Since we are making the average, the plot is noisy. The bigger the value you average over, the smoother the plot will be [blue average over 1000, red average over 5000].
 
-img
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/LargeScaleML/gdl9.png" alt="GDL9" width="450"/>
 
 One extra thing to keep in mind.
 
-img
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/LargeScaleML/gdl10.png" alt="GDL10" width="450"/>
 
 Thanks to this, instead of have a costfunction wandering around the global minimum, like in the following image:
 
-img
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/LargeScaleML/gdl11.png" alt="GDL11" width="450"/>
 
 We will have something more like this. This is because we are decreasing the value of the learning rate when we iterate.
 
-img
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/LargeScaleML/gdl12.png" alt="GDL12" width="450"/>
 
