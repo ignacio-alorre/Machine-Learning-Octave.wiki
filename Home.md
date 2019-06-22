@@ -18,3 +18,17 @@ Wiki index for Machine Learning
     * [NN Cost Function and Backpropagation](https://github.com/ignacio-alorre/Machine-Learning/wiki/NN-Cost-Function-and-Backpropagation)
     * [NN Backpropagation in Practice](https://github.com/ignacio-alorre/Machine-Learning/wiki/NN-Backpropagation-in-Practice)
 
+* Clustering
+    * [Clustering](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Clustering)
+    * [Dimensional Reduction Motivation](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Dimensional-Reduction-Motivation)
+    * [Principal Com[ponent Analysis](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Principal-Component-Analysis)
+    * [Applying PCA](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Applying-PCA)
+
+* Anomaly Detection
+    * [Density Estimation](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Density-Estimation)
+    * [Multivariate Gaussian Distribution](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Multivariate-Gaussian-Distribution)
+    * []()
+    * []()
+
+
+
