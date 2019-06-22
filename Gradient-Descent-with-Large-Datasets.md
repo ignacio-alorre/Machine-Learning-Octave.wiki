@@ -2,13 +2,13 @@ We've already seen that one of the best ways to get a high performance machine l
 
 Now let's imagine we need to learn gradient descent with m= 10.000.000
 
-<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/LargeScaleML/gdl.png" alt="GDL1" width="450"/>
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/LargeScaleML/gdl1.png" alt="GDL1" width="450"/>
 
 Suppose you are facing a supervised learning problem and have a very large dataset (m = 100,000,000). How can you tell if using all of the data is likely to perform much better than using a small subset of the data (say m = 1000)?
 
 Plot a learning curve for a range of values of m and verify that the algorithm has high variance when m is small.
 
-img
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/LargeScaleML/gdl2.png" alt="GDL2" width="450"/>
 
 The plot on the left presents high variance. The Plot on the right presents high variance. If the plot on the left is the result fot 1000 examples, we can see that by increasing  our amount of samples we will not get better results, so it doesn't really make sense. However if we have a plot as on the left side we may consider that by increasing the number of samples we will be able to get better results.
 
