@@ -21,7 +21,7 @@ Wiki index for Machine Learning
 * Clustering
     * [Clustering](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Clustering)
     * [Dimensional Reduction Motivation](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Dimensional-Reduction-Motivation)
-    * [Principal Com[ponent Analysis](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Principal-Component-Analysis)
+    * [Principal Component Analysis](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Principal-Component-Analysis)
     * [Applying PCA](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Applying-PCA)
 
 * Anomaly Detection
