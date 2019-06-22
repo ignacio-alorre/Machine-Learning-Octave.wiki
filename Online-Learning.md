@@ -12,7 +12,7 @@ This kind of online learning can adapt easily to changing user preferences.
 
 You have an online shop which sells phones.
 
-<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/LargeScaleML/ol1.png" alt="OL1" width="450"/>
+<img src="/ignacio-alorre/Machine-Learning/blob/master/_Images/LargeScaleML/ol2.png" alt="OL2" width="450"/>
 
 We calculate the probability that the user press a link on the phone we offer him after analysis the features he introduced. This problem is call predict **Click Through Rate (CTR)**.
 
