@@ -27,8 +27,8 @@ Wiki index for Machine Learning
 * Anomaly Detection
     * [Density Estimation](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Density-Estimation)
     * [Multivariate Gaussian Distribution](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Multivariate-Gaussian-Distribution)
-    * []()
-    * []()
+    * [Predicting Movie Rating](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Predicting-Movie-Rating)
+    * [Collaborative Filtering](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Collaborative-Filtering)
 
 
 
