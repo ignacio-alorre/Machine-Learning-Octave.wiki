@@ -30,5 +30,8 @@ Wiki index for Machine Learning
     * [Predicting Movie Rating](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Predicting-Movie-Rating)
     * [Collaborative Filtering](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Collaborative-Filtering)
 
-
+* Large Scale Machine Learning
+    * [Gradient Descent With Large Datasets](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Gradient-Descent-with-Large-Datasets)
+    * [Online Learning](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Online-Learning)
+    * [Map Reduce and Data Parallelism](https://github.com/ignacio-alorre/Machine-Learning-Octave/wiki/Map-Reduce-and-Data-Parallelism)
 
